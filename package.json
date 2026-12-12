@@ -1,6 +1,6 @@
 {
   "name": "dsh-question-notifier",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "type": "module",
   "description": "Non-modal reminders and optional system notifications for pending DSH questions and plan reviews.",
   "author": "MeirinRuan",
@@ -29,13 +29,13 @@
     "docs/guide.zh.md"
   ],
   "engines": {
-    "dsh": "0.2.2-rc.1",
+    "dsh": "0.2.3-alpha.4 || >=0.3.0-0 <0.4.0-0",
     "node": "^22.19.0 || >=24.0.0"
   },
   "packageManager": "pnpm@11.28.5",
   "dsh": {
     "bundle": {"patch": "./cordis.patch.yml"},
-    "client": {"platform": "web", "inject": ["@deepseek-ai/dsh-client-ui-session", "@deepseek-ai/dsh-client-ui-workspace", "@deepseek-ai/dsh-client-locale"]}
+    "client": {"platform": "web", "inject": ["@deepseek-ai/dsh-client-ui-session", "@deepseek-ai/dsh-client-ui-session-status", "@deepseek-ai/dsh-client-ui-workspace", "@deepseek-ai/dsh-client-locale"]}
   },
   "scripts": {
     "build": "node scripts/build.mjs",

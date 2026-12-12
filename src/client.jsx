@@ -4,7 +4,7 @@ import {createPortal} from 'react-dom';
 import {pendingQuestions, visibleQuestions, pruneAcknowledged} from './questions.mjs';
 
 export const name = 'question-notifier-client';
-export const inject = ['slots', 'locale', 'uiWorkspace'];
+export const inject = ['slots', 'locale', 'uiWorkspace', 'uiSession.sessionStatus'];
 const NS = 'questionNotifier';
 const dictionaries = {
   zh: {

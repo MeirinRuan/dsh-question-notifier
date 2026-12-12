@@ -4,7 +4,7 @@
 
 ## Compatibility
 
-This bundle supports DSH `0.2.2-rc.1` exactly. It uses DSH's existing client session status, workspace navigation, locale dictionaries and UI slots. Other DSH releases require compatibility review before changing the declared engine. Node.js must satisfy `^22.19.0 || >=24.0.0`.
+This bundle supports DSH `0.2.3-alpha.4 || >=0.3.0-0 <0.4.0-0`. It uses DSH's independent client session-status plugin, workspace navigation, locale dictionaries and UI slots. Node.js must satisfy `^22.19.0 || >=24.0.0`.
 
 ## Installation
 
